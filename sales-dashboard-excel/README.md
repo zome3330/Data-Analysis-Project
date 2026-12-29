@@ -14,8 +14,8 @@ Interactive Excel dashboard analyzing sales performance and KPIs.
 - Regional performance analysis
 
 ## Dashboard Preview
+![Sales Dashboard](<IMG-20260429-WA0024(1).jpg>)
 
 ## Project Files
-- Sales Dashboard.pbix
-- Dataset.xlsx
-<img width="100%" src="sales-dashboard.png">
+- [First Project Dashboard.xlsx](<First Project Dashboard.xlsx>)
+

@@ -15,6 +15,6 @@ This project presents an interactive Power BI dashboard for analyzing bike sales
 - Regional Performance
 
 ## Dashboard Preview
-[Bike Sales Dashboard](screenshot.png)
+![Bike Sales Dashboard](<Screenshot 2026-08-02 155857.png>)
 ## Files
-- Bike Sales Dashboard.pbix
+- [Bike Dashboard.pbix](<Bike Dashboard.pbix>)
