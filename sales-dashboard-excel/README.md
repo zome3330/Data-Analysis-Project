@@ -28,4 +28,4 @@ An interactive Excel dashboard showing sales and profit from 2014 to 2017, with 
 Excel: Data Model, PivotTables, PivotCharts, slicers and a timeline
 
 ## File
-[First Project Dashboard.xlsx](<First Project Dashboard.xlsx>)
+[Sales Dashboard Project.xlsx](<Sales Dashboard Project.xlsx>)
