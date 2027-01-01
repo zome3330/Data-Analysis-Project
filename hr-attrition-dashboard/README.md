@@ -2,6 +2,9 @@
 
 A two-page Power BI dashboard that looks at who works at the company and who leaves, using the IBM HR Analytics Employee Attrition sample dataset.
 
+![Employees Overview](employees-overview.png)
+![Attrition Employees](attrition-employees.png)
+
 ## Questions
 - How many employees left, and what is the attrition rate?
 - Which job roles and tenure groups lose the most people?
